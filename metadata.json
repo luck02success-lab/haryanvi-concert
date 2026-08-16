@@ -1,0 +1,6 @@
+{
+  "name": "Haryanvi Concert Nostalgia",
+  "description": "A deeply immersive nostalgic web experience celebrating Haryanvi concert culture, classic Raagni beats, vintage Ahuja sound systems, interactive desi rhythms, and live concert stage visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
